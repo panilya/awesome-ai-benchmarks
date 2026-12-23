@@ -410,6 +410,13 @@ We welcome contributions! Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for
   - Year: 2025
   - Tags: benchmark, ai models, engineering drawings, dimension extraction, text extraction, multimodal
 
+- **Office & PDF Local Fidelity Benchmark** - Open-source (MIT) benchmark corpus and zero-upload verifier for testing PDF redaction text-leak security, Info/XMP metadata stripping, and local OOXML/PDF fidelity
+  - Website: https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/
+  - Code: https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark
+  - Year: 2026
+  - Metrics: Redaction Leak Recall, Metadata Strip Rate, OOXML Round-Trip Fidelity
+  - Tags: document processing, pdf redaction, security, ooxml, privacy, evaluation
+
 ### Translation & Multilingual
 
 #### General Translation Evaluation
