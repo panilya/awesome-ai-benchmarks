@@ -1919,11 +1919,28 @@
                 "factuality",
                 "reality"
               ]
+            },
+            {
+              "name": "ConfidenceBench",
+              "description": "Tests whether LLMs know when they're wrong by scoring verbalized confidence against accuracy with the Brier score",
+              "paper": "https://arxiv.org/abs/2607.20526",
+              "code": "https://github.com/mattffc/confidencebench",
+              "website": "https://confidencebench.com/",
+              "leaderboard": "https://confidencebench.com/",
+              "year": 2026,
+              "metrics": "Brier score, accuracy",
+              "tags": [
+                "calibration",
+                "uncertainty",
+                "overconfidence",
+                "text",
+                "general"
+              ]
             }
           ]
         }
       ]
     }
   ],
-  "lastUpdated": "2026-08-28T21:21:56.395Z"
+  "lastUpdated": "2026-12-24T10:05:57.000Z"
 }
