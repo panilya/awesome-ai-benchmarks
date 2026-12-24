@@ -42,7 +42,7 @@ A curated list of 100+ AI benchmarks across various domains including Agent Capa
 
 ## 📊 Statistics
 
-- **Total Benchmarks**: 114
+- **Total Benchmarks**: 115
 - **Categories**: 6
 - **Subcategories**: 24
 - **Last Updated**: 2026-07-28
@@ -891,6 +891,15 @@ We welcome contributions! Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for
   - Leaderboard: https://sheet.zoho.com/sheet/open/mz41j09cc640a29ba47729fed784a263c1d08
   - Year: 2025
   - Tags: alignment, safety, beneficial, factuality, reality
+
+- **ConfidenceBench** - Tests whether LLMs know when they're wrong by scoring verbalized confidence against accuracy with the Brier score
+  - Paper: https://arxiv.org/abs/2607.20526
+  - Code: https://github.com/mattffc/confidencebench
+  - Website: https://confidencebench.com/
+  - Leaderboard: https://confidencebench.com/
+  - Year: 2026
+  - Metrics: Brier score, accuracy
+  - Tags: calibration, uncertainty, overconfidence, text, general
 
 
 ## License
