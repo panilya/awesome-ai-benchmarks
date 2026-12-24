@@ -189,6 +189,22 @@
                 "environment",
                 "system administration"
               ]
+            },
+            {
+              "name": "LevelBench-100",
+              "description": "Multi-file CLI, browser, and ERP evaluation benchmark testing AI agents across 100 real-world accounting and financial close workflows",
+              "website": "https://levelcfo.com/benchmarks/agentic-accounting/",
+              "leaderboard": "https://levelcfo.com/benchmarks/agentic-accounting/",
+              "code": "https://github.com/levelcfo/levelbench-100",
+              "year": 2026,
+              "tags": [
+                "accounting",
+                "finance",
+                "agent interaction",
+                "terminal",
+                "browser",
+                "multi-file"
+              ]
             }
           ]
         },
@@ -1942,5 +1958,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-24T10:05:57.000Z"
+  "lastUpdated": "2026-12-24T10:08:12.626Z"
 }
