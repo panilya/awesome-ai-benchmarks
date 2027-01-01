@@ -318,6 +318,14 @@ We welcome contributions! Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for
   - Year: 2025
   - Tags: video captioning, text-to-video, controllable generation, comprehensive, evaluation
 
+- **GameplayQA** - Question answering on first-person gameplay videos from nine 3D games, covering perception, temporal reasoning, and cross-video understanding
+  - Website: https://hats-ict.github.io/gameplayqa/
+  - Paper: https://arxiv.org/abs/2603.24329
+  - Code: https://github.com/HATS-ICT/GameplayQA
+  - Year: 2026
+  - Metrics: Multiple-choice accuracy
+  - Tags: video understanding, multimodal, egocentric, multi-video, temporal reasoning
+
 #### Multimodal Evaluation
 - **StructEval** - Benchmarking LLMs' structured-output generation and conversion across 18 text and visual formats; StructEval-V evaluates renderable HTML, React, SVG, Canvas, and visualization-code outputs with structural and VQA checks
   - Paper: https://arxiv.org/abs/2505.20139
